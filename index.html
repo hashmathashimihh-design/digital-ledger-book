@@ -16,25 +16,24 @@ header{position:sticky;top:0;background:#0a5c36;color:#fff;padding:6px 4px 6px;t
 #pname{position:sticky;top:88px;z-index:9;margin-top:8px}
 .mainbtn{display:block;width:calc(100% - 10px);margin:5px;padding:9px;border:0;border-radius:8px;background:#0a5c36;color:#fff;font-weight:bold;font-size:12px}
 .hidden{display:none!important}
-.small{background:#fff;color:#0a5c36;border:1px solid #0a5c36;border-radius:4px;padding:1px 4px;margin:1px;font-size:9px;line-height:1.2}
+.small{background:#fff;color:#0a5c36;border:1px solid #0a5c36;border-radius:3px;padding:0 3px;margin:1px;font-size:8px;line-height:1.3}
 .danger{color:#c00;border-color:#c00}.plus{color:#087a45;font-weight:bold}.minus{color:#c00;font-weight:bold}
-table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:90px;table-layout:fixed}
-th{background:#0a5c36;color:#fff;padding:5px 1px;font-size:9px;white-space:nowrap}
-td{border-bottom:1px solid #ddd;padding:6px 1px;text-align:center;font-size:10px;overflow-wrap:anywhere;vertical-align:middle}
-th:nth-child(1),td:nth-child(1){width:7%;white-space:nowrap;font-size:9px;padding:4px 1px}
-th:nth-child(2),td:nth-child(2){width:13%;white-space:nowrap;font-size:9px}
-th:nth-child(3),td:nth-child(3){width:31%}
-th:nth-child(4),td:nth-child(4){width:15%;white-space:nowrap;font-size:10px}
-th:nth-child(5),td:nth-child(5){width:16%;font-size:10px}
-th:nth-child(6),td:nth-child(6){width:18%;white-space:nowrap;font-size:10px}
+table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:90px;table-layout:fixed;border:2px solid #0a5c36}
+th{background:#0a5c36;color:#fff;padding:5px 1px;font-size:8px;white-space:nowrap;border:1px solid #7ab89d}
+td{border:1px solid #b8d8c8;padding:5px 1px;text-align:center;font-size:9px;overflow-wrap:anywhere;word-break:break-word;vertical-align:middle;background:#fff;max-width:0;overflow:hidden}
+th:nth-child(1),td:nth-child(1){width:6%;white-space:nowrap;font-size:8px;padding:3px 1px;border-right:2px solid #0a5c36}
+th:nth-child(2),td:nth-child(2){width:15%;white-space:nowrap;font-size:8px}
+th:nth-child(3),td:nth-child(3){width:26%}
+th:nth-child(4),td:nth-child(4){width:16%;font-size:8px;white-space:normal;word-break:break-word}
+th:nth-child(5),td:nth-child(5){width:14%;font-size:8px;white-space:normal;word-break:break-word}
+th:nth-child(6),td:nth-child(6){width:23%;font-size:8px;white-space:normal;word-break:break-word}
 .modal{display:none;position:fixed;inset:0;background:#0008;z-index:50;align-items:center;justify-content:center;padding:10px}
 .modal.show{display:flex}.box{background:#fff;border-radius:12px;padding:14px;width:100%;max-width:450px;max-height:92vh;overflow:auto}
 .box input,.box select,.box textarea{width:100%;padding:9px;margin:5px 0 10px;border:1px solid #0a5c36;border-radius:8px;background:#fff;font-size:13px}
 .actions{display:flex;gap:8px}.actions button{flex:1;border:0;border-radius:8px;padding:10px;font-weight:bold;font-size:12px}
-.savebtn{background:#0a5c36;color:#fff}
+.savebtn{background:#0a5c36;color:#fff}.cancelBtn,.closeBtn{background:#eee;color:#333}
 .pm{display:flex;gap:8px;margin:5px 0}.pm button{flex:1;border:2px solid #0a5c36;border-radius:8px;padding:10px;background:#fff;color:#0a5c36;font-weight:bold;font-size:13px}
 .pm button.onP{background:#087a45;color:#fff}.pm button.onM{background:#c00;border-color:#c00;color:#fff}
-.rangeRow{display:flex;gap:8px;align-items:center}.rangeRow input{flex:1}
 #backFab{position:fixed;left:10px;bottom:12px;height:36px;padding:0 12px;border:0;border-radius:18px;background:#16499b;color:#fff;font-size:12px;font-weight:bold;z-index:30;box-shadow:0 2px 6px #777}
 #topFab{position:fixed;right:10px;bottom:12px;width:38px;height:38px;border:0;border-radius:50%;background:#0a5c36;color:#fff;font-size:18px;z-index:30;box-shadow:0 2px 6px #777}
 #addFab{position:fixed;right:56px;bottom:12px;width:38px;height:38px;border:0;border-radius:50%;background:#087a45;color:#fff;font-size:22px;z-index:30;box-shadow:0 2px 6px #777}
@@ -46,13 +45,9 @@ th:nth-child(6),td:nth-child(6){width:18%;white-space:nowrap;font-size:10px}
 #fingerBtn{display:none!important}
 #pinMsg{color:#c00;font-size:11px;min-height:16px}
 .link{background:none;border:0;color:#0a5c36;text-decoration:underline;font-weight:bold;margin-top:8px;font-size:12px}
-#printTitle{display:none}#mPrint{align-items:flex-start;padding:0;background:#888}
-#printBox{background:#fff;width:100%;max-width:800px;min-height:100vh;margin:0 auto;padding:18px 10px 90px;overflow:auto}
-#printBox table{margin-bottom:10px}#printBox th{font-size:13px;padding:10px 4px}#printBox td{font-size:13px;padding:9px 4px}
-#printBar{position:fixed;left:0;right:0;bottom:0;background:#fff;padding:10px;display:flex;gap:8px;box-shadow:0 -2px 8px #999;z-index:60}
-#printBar button{flex:1;border:0;border-radius:8px;padding:13px;font-weight:bold}
+#printTitle{display:none}
 @media print{@page{size:A4 portrait;margin:10mm}*{print-color-adjust:exact}body{background:#fff}
-header,button,.search,.modal,#pinGate,#printBar{display:none!important}#detailView{display:block!important}
+header,button,.search,.modal,#pinGate,#printBar,#editToggle{display:none!important}#detailView{display:block!important}
 #printTitle{display:block;text-align:center;font-size:30px;font-weight:bold;color:#0a5c36;margin-bottom:14px}
 #pname{position:static;font-size:22px;margin:0 0 14px;padding:16px}table{width:100%;margin:0}
 th{font-size:18px;padding:16px 4px;background:#0a5c36!important;color:#fff!important}
@@ -62,129 +57,124 @@ td{font-size:18px;padding:15px 4px}tr{page-break-inside:avoid}}
 <div class="head">📒 Digital LEDGER BOOK</div>
 <div class="madeBy">Made By Hashmat Khan ✨</div>
 <div class="headBtns">
-<button id="backBtn" class="hidden" onclick="goHome()"></button>
+<button id="backBtn" class="hidden" onclick="goHome()">← Back</button>
 <button onclick="changePin()">🔒 PIN</button>
-<button id="btnCode" onclick="showRecovery()"></button>
-<button id="btnNewCode" onclick="setRecovery(true)"></button>
-<button id="btnNew" onclick="openNew()"></button>
+<button id="btnCode" onclick="showRecovery()">🔑 Code</button>
+<button id="btnNewCode" onclick="setRecovery(true)">🔄 New Code</button>
+<button id="btnNew" onclick="openNew()">+ New</button>
 </div></header>
 
 <section id="listView">
-<div class="search"><input id="search" oninput="renderList()"></div>
+<div class="search"><input id="search" oninput="renderList()" placeholder="🔍 Search khata..."></div>
 <div id="plist"></div><div id="allTotal" class="total"></div>
-<button class="mainbtn" style="background:#fff;color:#0a5c36;border:2px solid #0a5c36" onclick="toggleEdit()" id="editToggleList"></button>
-<button class="mainbtn" onclick="openNew()" id="btnAddKhata"></button>
-<button class="mainbtn" onclick="doBackup()" id="btnBackup1"></button>
-<button class="mainbtn" onclick="openRestore()" id="btnRestore1"></button>
+<button class="mainbtn" style="background:#fff;color:#0a5c36;border:2px solid #0a5c36" onclick="toggleEdit()" id="editToggleList">Show Edit & Delete</button>
+<button class="mainbtn" onclick="openNew()" id="btnAddKhata">+ Add New Khata</button>
+<button class="mainbtn" onclick="doBackup()" id="btnBackup1">⬇ Backup</button>
+<button class="mainbtn" onclick="openRestore()" id="btnRestore1">⬆ Restore</button>
 </section>
 
 <section id="detailView" class="hidden">
-<button class="mainbtn" style="background:#fff;color:#0a5c36;border:2px solid #0a5c36" onclick="toggleEdit()" id="editToggle"></button>
-<button class="mainbtn" style="background:#555;display:none!important" onclick="openPrintPreview()" id="btnPrint"></button>
-<button class="mainbtn" style="background:#16499b;display:none!important" onclick="openShare()" id="btnShare"></button>
+<button class="mainbtn" style="background:#fff;color:#0a5c36;border:2px solid #0a5c36" onclick="toggleEdit()" id="editToggle">Show Edit & Delete</button>
 <div id="printTitle">📒 Digital LEDGER BOOK<br><small>Made By Hashmat Khan ✨</small></div>
 <div class="total" id="pname"></div>
-<table><thead><tr><th>No.</th><th class="thDate"></th><th class="thDetails"></th><th class="thAmount"></th><th class="thExtra"></th><th class="thRemaining"></th></tr></thead>
+<table><thead><tr><th>No</th><th class="thDate">Date</th><th class="thDetails">Details</th><th class="thAmount">Amount</th><th class="thExtra">Extra</th><th class="thRemaining">Remaining</th></tr></thead>
 <tbody id="entries"></tbody></table>
 </section>
 
-<button id="backFab" class="hidden" onclick="goHome()"></button>
+<button id="backFab" class="hidden" onclick="goHome()">← Back</button>
 <button id="topFab" class="hidden" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <button id="addFab" class="hidden" onclick="openEntry()">+</button>
 
-<div class="modal" id="mShare"><div class="box"><h3 id="shareTitle"></h3>
-<p id="shareInfo" style="font-size:13px"></p>
-<button class="mainbtn" style="width:100%;margin:8px 0" onclick="shareRange('last30')" id="btnLast30"></button>
-<button class="mainbtn" style="width:100%;margin:8px 0;background:#16499b" onclick="shareRange('all')" id="btnAll"></button>
-<p style="font-weight:bold;margin:14px 0 4px" id="customTxt"></p>
-<div class="rangeRow"><span id="fromTxt"></span><input id="shareFrom" type="number" min="1"><span id="toTxt"></span><input id="shareTo" type="number" min="1"></div>
-<p style="font-size:12px;color:#555" id="shareNote"></p>
-<div class="actions"><button onclick="closeModal('mShare')" class="cancelBtn"></button>
-<button class="savebtn" onclick="shareRange('custom')" id="btnSharePic"></button></div>
-<p id="shareStatus" style="font-size:12px"></p></div></div>
+<div class="modal" id="mPerson"><div class="box"><h3 id="personTitle">Khata Name</h3>
+<input id="personName" placeholder="Enter name">
+<div class="actions"><button onclick="closeModal('mPerson')" class="cancelBtn">Cancel</button>
+<button class="savebtn" onclick="savePerson()" id="savePersonBtn">Save</button></div></div></div>
 
-<div class="modal" id="mPrint"><div id="printBox">
-<div style="text-align:center;font-size:20px;font-weight:bold;color:#0a5c36">📒 Digital LEDGER BOOK<br><small style="font-size:12px">Made By Hashmat Khan ✨</small></div>
-<div class="total" id="printBalance"></div>
-<table><thead><tr><th>No.</th><th class="thDate"></th><th class="thDetails"></th><th class="thAmount"></th><th class="thExtra"></th><th class="thRemaining"></th></tr></thead>
-<tbody id="printEntries"></tbody></table>
-<div id="printBar"><button onclick="closeModal('mPrint')" id="btnClosePrint"></button>
-<button class="savebtn" onclick="window.print()" id="btnDoPrint"></button></div></div></div>
-
-<div class="modal" id="mPerson"><div class="box"><h3 id="personTitle"></h3>
-<input id="personName">
-<div class="actions"><button onclick="closeModal('mPerson')" class="cancelBtn"></button>
-<button class="savebtn" onclick="savePerson()" id="savePersonBtn"></button></div></div></div>
-
-<div class="modal" id="mEntry"><div class="box"><h3 id="entryTitle"></h3>
-<label class="thDate"></label><input id="date">
-<label class="thDetails"></label><input id="details">
-<label class="thAmount"></label>
-<div class="pm"><button id="btnPlus" onclick="setSign(1)"></button><button id="btnMinus" onclick="setSign(-1)"></button></div>
+<div class="modal" id="mEntry"><div class="box"><h3 id="entryTitle">Add Entry</h3>
+<label class="thDate">Date</label><input id="date">
+<label class="thDetails">Details</label><input id="details">
+<label class="thAmount">Amount</label>
+<div class="pm"><button id="btnPlus" onclick="setSign(1)">+ Take</button><button id="btnMinus" onclick="setSign(-1)">- Give</button></div>
 <input id="amount" type="number" step="any" inputmode="decimal">
-<label id="curLabel"></label><select id="currency"></select>
-<label class="thExtra"></label><input id="extra">
-<div class="actions"><button onclick="closeModal('mEntry')" class="cancelBtn"></button>
-<button class="savebtn" onclick="saveEntry()" id="saveEntryBtn"></button></div></div></div>
+<label id="curLabel">Currency</label><select id="currency"></select>
+<label class="thExtra">Extra</label><input id="extra">
+<div class="actions"><button onclick="closeModal('mEntry')" class="cancelBtn">Cancel</button>
+<button class="savebtn" onclick="saveEntry()" id="saveEntryBtn">Save</button></div></div></div>
 
-<div class="modal" id="mBackup"><div class="box"><h3 id="backupTitle"></h3>
+<div class="modal" id="mBackup"><div class="box"><h3 id="backupTitle">⬇ Backup</h3>
 <p style="font-size:13px" id="backupNote"></p>
-<button class="mainbtn" style="width:100%;margin:8px 0" onclick="downloadBackup()" id="btnDownload"></button>
+<button class="mainbtn" style="width:100%;margin:8px 0" onclick="downloadBackup()" id="btnDownload">⬇ Download Backup File</button>
 <textarea id="backupText" rows="6"></textarea>
-<div class="actions"><button onclick="closeModal('mBackup')" class="closeBtn"></button>
-<button class="savebtn" onclick="copyBackup()" id="btnCopy"></button></div>
+<div class="actions"><button onclick="closeModal('mBackup')" class="closeBtn">Close</button>
+<button class="savebtn" onclick="copyBackup()" id="btnCopy">Copy Backup</button></div>
 <p id="backupStatus" style="font-size:12px"></p></div></div>
 
-<div class="modal" id="mRestore"><div class="box"><h3 id="restoreTitle"></h3>
-<label id="restoreFileLabel"></label>
+<div class="modal" id="mRestore"><div class="box"><h3 id="restoreTitle">⬆ Restore</h3>
+<label id="restoreFileLabel">Select backup file</label>
 <input id="restoreFile" type="file" accept=".json,application/json">
-<button class="mainbtn" style="width:100%;margin:8px 0" onclick="restoreFromFile()" id="btnRestoreFile"></button>
-<label id="pasteLabel"></label>
-<textarea id="restoreText" rows="5"></textarea>
-<div class="actions"><button onclick="closeModal('mRestore')" class="cancelBtn"></button>
-<button class="savebtn" onclick="doRestore()" id="btnRestorePaste"></button></div></div></div>
+<button class="mainbtn" style="width:100%;margin:8px 0" onclick="restoreFromFile()" id="btnRestoreFile">Restore Selected File</button>
+<label id="pasteLabel">Or paste backup text</label>
+<textarea id="restoreText" rows="5" placeholder="Or paste backup text"></textarea>
+<div class="actions"><button onclick="closeModal('mRestore')" class="cancelBtn">Cancel</button>
+<button class="savebtn" onclick="doRestore()" id="btnRestorePaste">Restore Pasted</button></div></div></div>
 
 <div id="pinGate"><div id="pinCard">
 <select id="langSel" onchange="setLang(this.value)"></select>
 <h2 style="color:#0a5c36">🔐 Digital Ledger Book</h2>
 <p style="font-size:12px;color:#0a5c36;font-weight:bold;margin-top:-8px">Made By Hashmat Khan ✨</p>
-<p id="pinTitle"></p>
-<input id="pinInput" type="password" inputmode="numeric" maxlength="8" placeholder="••••••">
-<button id="pinAction" onclick="submitPin()"></button>
+<p id="pinTitle">Enter your 6 digit PIN</p>
+<input id="pinInput" type="password" inputmode="numeric" maxlength="12" placeholder="••••••">
+<button id="pinAction" onclick="submitPin()">Unlock</button>
 <div id="pinMsg"></div>
-<button class="link" id="forgot" onclick="forgotPin()"></button>
+<button class="link" id="forgot" onclick="forgotPin()">Forgot PIN?</button>
 </div></div>
 
 <script>
 const $=id=>document.getElementById(id);
 const KEY='khata_data_v1',PIN='khata_pin_v1',REC='khata_recovery_v1',LANG='khata_lang_v2';
-let data={persons:[]},curId=null,mode='unlock',firstPin='',editIndex=-1,showEdit=true,sign=1;
+let data={persons:[]},curId=null,mode='unlock',firstPin='',firstRec='',afterPinAction=null,editIndex=-1,showEdit=true,sign=1;
 try{data=JSON.parse(localStorage.getItem(KEY))||data}catch(e){}
 const T={
-en:["← Back","🔑 Code","🔄 New Code","+ New","🔍 Search khata...","Hide Edit & Delete","Show Edit & Delete","+ Add New Khata","⬇ Backup","⬆ Restore","↗ Share Khata Picture","🖨 Print Preview","Date","Details","Amount","Extra","Remaining","↗ Share Picture","Last 30 Entries","All Entries","Custom: from where to where","From","To","Entry 1 is oldest, last number is newest.","Cancel","Close","Khata Name","Enter name","Save","Add Entry","Edit Entry","Currency","+ Take","- Give","Download or copy and save in Notes. Open file in Chrome for download.","⬇ Download Backup File","Copy Backup","Select backup file","Restore Selected File","Or paste backup text","Restore Pasted","Forgot PIN?","Unlock","Create PIN","TOTAL","FINAL BALANCE","entries","Edit","Delete","🖨 Print","Enter your 6 digit PIN","Make your 6 digit PIN","Enter PIN again","Make new 6 digit PIN","Enter current PIN","Enter your 8 digit Recovery Code","Wrong PIN","Wrong Recovery Code","Enter 6 digit PIN","PIN did not match","Write name","Delete khata?","Delete entry?","No entry","Write details and amount"],
-urR:["← Wapas","🔑 Code","🔄 Naya Code","+ Naya","🔍 Khata dhoondo...","Edit Chhupao","Edit Dikhao","+ Naya Khata","⬇ Backup","⬆ Restore","↗ Picture Share Karo","🖨 Print Dekho","Tareekh","Tafseel","Raqam","Extra","Baqi","↗ Picture Share Karo","Aakhri 30 Entries","Saari Entries","Custom: kahan se kahan tak","Se","Tak","Entry 1 sab se purani hai, aakhri number sab se nayi hai.","Cancel","Band Karo","Khata Ka Naam","Naam likho","Save Karo","Entry Daalo","Entry Badlo","Currency","+ Lena","- Dena","Download karo ya Copy karke Notes me save kar lo. Download ke liye file Chrome me kholo.","⬇ Backup File Download Karo","Backup Copy Karo","Backup file select karo","Select File Restore Karo","Ya backup text paste karo","Paste Wala Restore Karo","PIN Bhool Gaye?","Kholo","PIN Banao","KUL","AAKHRI BALANCE","entries","Badlo","Delete","🖨 Print Karo","Apna 6 digit PIN daalo","Apna 6 digit PIN banao","PIN dobara daalo","Naya 6 digit PIN banao","Current PIN daalo","Apna 8 digit Recovery Code daalo","PIN ghalat hai","Recovery Code ghalat hai","6 digit PIN daalo","PIN match nahi hua","Naam likho","Khata delete karein?","Entry delete karein?","Koi entry nahi hai","Tafseel aur raqam likho"],
-ur:["← واپس","🔑 کوڈ","🔄 نیا کوڈ","+ نیا","🔍 کھاتہ تلاش کریں...","ترمیم چھپائیں","ترمیم دکھائیں","+ نیا کھاتہ","⬇ بیک اپ","⬆ بحال کریں","↗ تصویر بھیجیں","🖨 پرنٹ دیکھیں","تاریخ","تفصیل","رقم","اضافی","باقی","↗ تصویر بھیجیں","آخری 30 اندراج","تمام اندراج","اپنی مرضی: کہاں سے کہاں تک","سے","تک","اندراج 1 سب سے پرانا ہے، آخری نمبر سب سے نیا ہے۔","منسوخ","بند کریں","کھاتے کا نام","نام لکھیں","محفوظ کریں","اندراج شامل کریں","اندراج بدلیں","کرنسی","+ لینا","- دینا","ڈاؤن لوڈ کریں یا کاپی کر کے نوٹس میں محفوظ کریں۔","⬇ بیک اپ فائل ڈاؤن لوڈ کریں","بیک اپ کاپی کریں","بیک اپ فائل منتخب کریں","منتخب فائل بحال کریں","یا بیک اپ متن چسپاں کریں","چسپاں والا بحال کریں","پن بھول گئے؟","کھولیں","پن بنائیں","کل","آخری بیلنس","اندراج","بدلیں","حذف","🖨 پرنٹ کریں","اپنا 6 ہندسوں کا پن ڈالیں","اپنا 6 ہندسوں کا پن بنائیں","پن دوبارہ ڈالیں","نیا 6 ہندسوں کا پن بنائیں","موجودہ پن ڈالیں","اپنا 8 ہندسوں کا ریکوری کوڈ ڈالیں","پن غلط ہے","ریکوری کوڈ غلط ہے","6 ہندسوں کا پن ڈالیں","پن مل نہیں رہا","نام لکھیں","کھاتہ حذف کریں؟","اندراج حذف کریں؟","کوئی اندراج نہیں","تفصیل اور رقم لکھیں"],
-ps:["← شاته","🔑 کوډ","🔄 نوی کوډ","+ نوی","🔍 حساب ولټوئ...","سمون پټ کړئ","سمون وښایئ","+ نوی حساب","⬇ بیک اپ","⬆ بېرته راوړئ","↗ انځور ولېږئ","🖨 چاپ وګورئ","نېټه","تفصیل","مقدار","اضافي","پاتې","↗ انځور ولېږئ","وروستي 30 ثبتونه","ټول ثبتونه","خپل خوښه: له کومه تر کومه","له","تر","ثبت 1 تر ټولو زوړ دی، وروستی شمېره تر ټولو نوی دی۔","لغوه","بند کړئ","د حساب نوم","نوم ولیکئ","خوندي کړئ","ثبت زیات کړئ","ثبت بدل کړئ","اسعار","+ اخیستل","- ورکول","ډاونلوډ کړئ یا کاپي کړئ او په نوټونو کې خوندي کړئ۔","⬇ بیک اپ فایل ډاونلوډ کړئ","بیک اپ کاپي کړئ","بیک اپ فایل وټاکئ","ټاکل شوی فایل بېرته راوړئ","یا بیک اپ متن کېږدئ","اېښودل شوی بېرته راوړئ","پن مو هېر شو؟","خلاص کړئ","پن جوړ کړئ","ټول","وروستی بیلانس","ثبتونه","بدل کړئ","ړنګ کړئ","🖨 چاپ کړئ","خپل 6 عددي پن واچوئ","خپل 6 عددي پن جوړ کړئ","پن بیا واچوئ","نوی 6 عددي پن جوړ کړئ","اوسنی پن واچوئ","خپل 8 عددي ریکوري کوډ واچوئ","پن غلط دی","ریکوري کوډ غلط دی","6 عددي پن واچوئ","پن برابر نه شو","نوم ولیکئ","حساب ړنګ شي؟","ثبت ړنګ شي؟","ثبت نشته","تفصیل او مقدار ولیکئ"],
-fa:["← برگشت","🔑 کد","🔄 کد جدید","+ جدید","🔍 جستجوی حساب...","پنهان کردن ویرایش","نمایش ویرایش","+ حساب جدید","⬇ پشتیبان","⬆ بازیابی","↗ ارسال عکس","🖨 پیش‌نمایش چاپ","تاریخ","جزئیات","مبلغ","اضافی","باقی","↗ ارسال عکس","30 ثبت آخر","همه ثبت‌ها","دلخواه: از کجا تا کجا","از","تا","ثبت 1 قدیمی‌ترین است، شماره آخر جدیدترین است۔","لغو","بستن","نام حساب","نام را بنویسید","ذخیره","افزودن ثبت","ویرایش ثبت","ارز","+ گرفتن","- دادن","دانلود کنید یا کپی کرده در یادداشت ذخیره کنید۔","⬇ دانلود فایل پشتیبان","کپی پشتیبان","فایل پشتیبان را انتخاب کنید","بازیابی فایل انتخابی","یا متن پشتیبان را بچسبانید","بازیابی چسبانده","پین را فراموش کردید؟","باز کردن","ساختن پین","مجموع","بیلانس نهایی","ثبت","ویرایش","حذف","🖨 چاپ","پین 6 رقمی خود را وارد کنید","پین 6 رقمی بسازید","پین را دوباره وارد کنید","پین 6 رقمی جدید بسازید","پین فعلی را وارد کنید","کد بازیابی 8 رقمی را وارد کنید","پین اشتباه است","کد بازیابی اشتباه است","پین 6 رقمی وارد کنید","پین برابر نشد","نام را بنویسید","حساب حذف شود؟","ثبت حذف شود؟","ثبتی نیست","جزئیات و مبلغ را بنویسید"],
-ar:["← رجوع","🔑 الرمز","🔄 رمز جديد","+ جديد","🔍 بحث...","إخفاء التعديل","إظهار التعديل","+ حساب جديد","⬇ نسخة احتياطية","⬆ استعادة","↗ مشاركة صورة","🖨 معاينة الطباعة","التاريخ","التفاصيل","المبلغ","إضافي","المتبقي","↗ مشاركة صورة","آخر 30 قيد","كل القيود","مخصص: من أين إلى أين","من","إلى","القيد 1 هو الأقدم، وآخر رقم هو الأحدث۔","إلغاء","إغلاق","اسم الحساب","اكتب الاسم","حفظ","إضافة قيد","تعديل قيد","العملة","+ أخذ","- إعطاء","نزّل أو انسخ واحفظ في الملاحظات۔","⬇ تنزيل ملف النسخة","نسخ النسخة","اختر ملف النسخة","استعادة الملف المختار","أو الصق نص النسخة","استعادة الملصق","نسيت الرقم السري؟","فتح","إنشاء الرقم","المجموع","الرصيد النهائي","قيود","تعديل","حذف","🖨 طباعة","أدخل رقمك السري 6 أرقام","اصنع رقمك السري 6 أرقام","أدخل الرقم مرة أخرى","اصنع رقماً جديداً 6 أرقام","أدخل الرقم الحالي","أدخل رمز الاستعادة 8 أرقام","الرقم خطأ","رمز الاستعادة خطأ","أدخل 6 أرقام","الرقم غير متطابق","اكتب الاسم","حذف الحساب؟","حذف القيد؟","لا يوجد قيد","اكتب التفاصيل والمبلغ"],
-hi:["← वापस","🔑 कोड","🔄 नया कोड","+ नया","🔍 खाता खोजें...","एडिट छिपाएं","एडिट दिखाएं","+ नया खाता","⬇ बैकअप","⬆ रिस्टोर","↗ तस्वीर भेजें","🖨 प्रिंट देखें","तारीख","विवरण","राशि","अतिरिक्त","बाकी","↗ तस्वीर भेजें","आखिरी 30 एंट्री","सारी एंट्री","अपनी मर्जी: कहाँ से कहाँ तक","से","तक","एंट्री 1 सबसे पुरानी है, आखिरी नंबर सबसे नई है।","रद्द करें","बंद करें","खाते का नाम","नाम लिखें","सहेजें","एंट्री जोड़ें","एंट्री बदलें","मुद्रा","+ लेना","- देना","डाउनलोड करें या कॉपी करके नोट्स में सहेजें।","⬇ बैकअप फाइल डाउनलोड करें","बैकअप कॉपी करें","बैकअप फाइल चुनें","चुनी फाइल रिस्टोर करें","या बैकअप टेक्स्ट चिपकाएं","चिपकाया रिस्टोर करें","पिन भूल गए?","खोलें","पिन बनाएं","कुल","अंतिम बैलेंस","एंट्री","बदलें","हटाएं","🖨 प्रिंट करें","अपना 6 अंकों का पिन डालें","अपना 6 अंकों का पिन बनाएं","पिन दोबारा डालें","नया 6 अंकों का पिन बनाएं","मौजूदा पिन डालें","अपना 8 अंकों का रिकवरी कोड डालें","पिन गलत है","रिकवरी कोड गलत है","6 अंकों का पिन डालें","पिन मेल नहीं खाया","नाम लिखें","खाता हटाएं?","एंट्री हटाएं?","कोई एंट्री नहीं","विवरण और राशि लिखें"],
-tr:["← Geri","🔑 Kod","🔄 Yeni Kod","+ Yeni","🔍 Hesap ara...","Düzenlemeyi Gizle","Düzenlemeyi Göster","+ Yeni Hesap","⬇ Yedek","⬆ Geri Yükle","↗ Resim Paylaş","🖨 Yazdırma Önizleme","Tarih","Detay","Tutar","Ekstra","Kalan","↗ Resim Paylaş","Son 30 Kayıt","Tüm Kayıtlar","Özel: nereden nereye","Başlangıç","Bitiş","1. kayıt en eski, son numara en yenidir.","İptal","Kapat","Hesap Adı","İsim yazın","Kaydet","Kayıt Ekle","Kayıt Düzenle","Para Birimi","+ Almak","- Vermek","İndirin veya kopyalayıp notlara kaydedin.","⬇ Yedek Dosyasını İndir","Yedeği Kopyala","Yedek dosyası seçin","Seçilen Dosyayı Geri Yükle","Veya yedek metni yapıştırın","Yapıştırılanı Geri Yükle","PIN'i unuttunuz mu?","Aç","PIN Oluştur","TOPLAM","SON BAKİYE","kayıt","Düzenle","Sil","🖨 Yazdır","6 haneli PIN'inizi girin","6 haneli PIN oluşturun","PIN'i tekrar girin","Yeni 6 haneli PIN oluşturun","Mevcut PIN'i girin","8 haneli Kurtarma Kodunuzu girin","PIN yanlış","Kurtarma Kodu yanlış","6 haneli PIN girin","PIN uyuşmadı","İsim yazın","Hesap silinsin mi?","Kayıt silinsin mi?","Kayıt yok","Detay ve tutar yazın"],
-de:["← Zurück","🔑 Code","🔄 Neuer Code","+ Neu","🔍 Konto suchen...","Bearbeiten ausblenden","Bearbeiten anzeigen","+ Neues Konto","⬇ Sicherung","⬆ Wiederherstellen","↗ Bild teilen","🖨 Druckvorschau","Datum","Details","Betrag","Extra","Rest","↗ Bild teilen","Letzte 30 Einträge","Alle Einträge","Benutzerdefiniert: von wo bis wo","Von","Bis","Eintrag 1 ist ältester, letzte Nummer neuester.","Abbrechen","Schließen","Kontoname","Name eingeben","Speichern","Eintrag hinzufügen","Eintrag bearbeiten","Währung","+ Nehmen","- Geben","Herunterladen oder kopieren und in Notizen speichern.","⬇ Sicherungsdatei herunterladen","Sicherung kopieren","Sicherungsdatei wählen","Gewählte Datei wiederherstellen","Oder Sicherungstext einfügen","Eingefügtes wiederherstellen","PIN vergessen?","Entsperren","PIN erstellen","GESAMT","ENDSALDO","Einträge","Bearbeiten","Löschen","🖨 Drucken","6-stellige PIN eingeben","6-stellige PIN erstellen","PIN erneut eingeben","Neue 6-stellige PIN erstellen","Aktuelle PIN eingeben","8-stelligen Wiederherstellungscode eingeben","PIN falsch","Code falsch","6-stellige PIN eingeben","PIN stimmt nicht überein","Name schreiben","Konto löschen?","Eintrag löschen?","Kein Eintrag","Details und Betrag schreiben"],
-fr:["← Retour","🔑 Code","🔄 Nouveau code","+ Nouveau","🔍 Rechercher...","Masquer modifier","Afficher modifier","+ Nouveau compte","⬇ Sauvegarde","⬆ Restaurer","↗ Partager image","🖨 Aperçu impression","Date","Détails","Montant","Extra","Restant","↗ Partager image","30 dernières entrées","Toutes les entrées","Personnalisé : de où à où","De","À","L'entrée 1 est la plus ancienne, le dernier numéro la plus récente.","Annuler","Fermer","Nom du compte","Écrire le nom","Enregistrer","Ajouter une entrée","Modifier l'entrée","Devise","+ Prendre","- Donner","Téléchargez ou copiez et enregistrez dans les notes.","⬇ Télécharger la sauvegarde","Copier la sauvegarde","Choisir le fichier de sauvegarde","Restaurer le fichier choisi","Ou coller le texte de sauvegarde","Restaurer le collé","PIN oublié ?","Déverrouiller","Créer le PIN","TOTAL","SOLDE FINAL","entrées","Modifier","Supprimer","🖨 Imprimer","Entrez votre PIN à 6 chiffres","Créez votre PIN à 6 chiffres","Entrez le PIN à nouveau","Créez un nouveau PIN à 6 chiffres","Entrez le PIN actuel","Entrez votre code de récupération à 8 chiffres","PIN incorrect","Code incorrect","Entrez un PIN à 6 chiffres","PIN non identique","Écrire le nom","Supprimer le compte ?","Supprimer l'entrée ?","Aucune entrée","Écrire détails et montant"],
-es:["← Atrás","🔑 Código","🔄 Código nuevo","+ Nuevo","🔍 Buscar cuenta...","Ocultar editar","Mostrar editar","+ Nueva cuenta","⬇ Copia","⬆ Restaurar","↗ Compartir imagen","🖨 Vista de impresión","Fecha","Detalles","Cantidad","Extra","Restante","↗ Compartir imagen","Últimos 30 registros","Todos los registros","Personalizado: desde dónde hasta dónde","Desde","Hasta","El registro 1 es el más antiguo, el último número el más nuevo.","Cancelar","Cerrar","Nombre de cuenta","Escribir nombre","Guardar","Añadir registro","Editar registro","Moneda","+ Tomar","- Dar","Descarga o copia y guarda en notas.","⬇ Descargar archivo de copia","Copiar copia","Seleccionar archivo de copia","Restaurar archivo seleccionado","O pegar texto de copia","Restaurar pegado","¿Olvidaste el PIN?","Desbloquear","Crear PIN","TOTAL","SALDO FINAL","registros","Editar","Eliminar","🖨 Imprimir","Ingresa tu PIN de 6 dígitos","Crea tu PIN de 6 dígitos","Ingresa el PIN otra vez","Crea un PIN nuevo de 6 dígitos","Ingresa el PIN actual","Ingresa tu código de recuperación de 8 dígitos","PIN incorrecto","Código incorrecto","Ingresa PIN de 6 dígitos","PIN no coincide","Escribir nombre","¿Eliminar cuenta?","¿Eliminar registro?","Sin registros","Escribir detalles y cantidad"],
-ru:["← Назад","🔑 Код","🔄 Новый код","+ Новый","🔍 Поиск счёта...","Скрыть правку","Показать правку","+ Новый счёт","⬇ Резерв","⬆ Восстановить","↗ Поделиться картинкой","🖨 Предпросмотр печати","Дата","Детали","Сумма","Дополнительно","Остаток","↗ Поделиться картинкой","Последние 30 записей","Все записи","Своё: откуда докуда","От","До","Запись 1 самая старая, последний номер самый новый.","Отмена","Закрыть","Название счёта","Введите имя","Сохранить","Добавить запись","Изменить запись","Валюта","+ Взять","- Дать","Скачайте или скопируйте и сохраните в заметках.","⬇ Скачать файл резерва","Копировать резерв","Выбрать файл резерва","Восстановить выбранный файл","Или вставить текст резерва","Восстановить вставленное","Забыли PIN?","Открыть","Создать PIN","ИТОГО","ИТОГОВЫЙ БАЛАНС","записей","Изменить","Удалить","🖨 Печать","Введите PIN из 6 цифр","Создайте PIN из 6 цифр","Введите PIN ещё раз","Создайте новый PIN из 6 цифр","Введите текущий PIN","Введите код восстановления из 8 цифр","PIN неверный","Код неверный","Введите PIN из 6 цифр","PIN не совпал","Введите имя","Удалить счёт?","Удалить запись?","Нет записей","Введите детали и сумму"],
-zh:["← 返回","🔑 代码","🔄 新代码","+ 新建","🔍 搜索账户...","隐藏编辑","显示编辑","+ 新账户","⬇ 备份","⬆ 恢复","↗ 分享图片","🖨 打印预览","日期","详情","金额","额外","剩余","↗ 分享图片","最后30条记录","全部记录","自定义：从哪里到哪里","从","到","记录1最旧，最后号码最新。","取消","关闭","账户名称","输入姓名","保存","添加记录","编辑记录","货币","+ 收取","- 给予","下载或复制并保存到备忘录。","⬇ 下载备份文件","复制备份","选择备份文件","恢复所选文件","或粘贴备份文本","恢复粘贴内容","忘记PIN？","解锁","创建PIN","总计","最终余额","记录","编辑","删除","🖨 打印","输入6位PIN","创建6位PIN","再次输入PIN","创建新6位PIN","输入当前PIN","输入8位恢复代码","PIN错误","恢复代码错误","输入6位PIN","PIN不一致","输入姓名","删除账户？","删除记录？","没有记录","输入详情和金额"]
+en:["← Back","🔑 Code","🔄 New Code","+ New","🔍 Search khata...","Hide Edit & Delete","Show Edit & Delete","+ Add New Khata","⬇ Backup","⬆ Restore","Date","Details","Amount","Extra","Remaining","Cancel","Close","Khata Name","Enter name","Save","Add Entry","Edit Entry","Currency","+ Take","- Give","Copy Backup","Forgot PIN?","Unlock","Create PIN","TOTAL","FINAL BALANCE","entries","Edit","Delete","Enter your 6 digit PIN","Make your 6 digit PIN","Enter PIN again","Make new 6 digit PIN","Enter current PIN","Enter your Recovery Code","Wrong PIN","Wrong Recovery Code","Enter 6 digit PIN","PIN did not match","Write name","Delete khata?","Delete entry?","No entry","Write details and amount","Download or copy and save in Notes.","⬇ Download Backup File","Select backup file","Restore Selected File","Or paste backup text","Restore Pasted","Download request sent."],
+urR:["← Wapas","🔑 Code","🔄 Naya Code","+ Naya","🔍 Khata dhoondo...","Edit Chhupao","Edit Dikhao","+ Naya Khata","⬇ Backup","⬆ Restore","Tareekh","Tafseel","Raqam","Extra","Baqi","Cancel","Band Karo","Khata Ka Naam","Naam likho","Save Karo","Entry Daalo","Entry Badlo","Currency","+ Lena","- Dena","Backup Copy Karo","PIN Bhool Gaye?","Kholo","PIN Banao","KUL","AAKHRI BALANCE","entries","Badlo","Delete","Apna 6 digit PIN daalo","Apna 6 digit PIN banao","PIN dobara daalo","Naya 6 digit PIN banao","Current PIN daalo","Apna Recovery Code daalo","PIN ghalat hai","Recovery Code ghalat hai","6 digit PIN daalo","PIN match nahi hua","Naam likho","Khata delete karein?","Entry delete karein?","Koi entry nahi hai","Tafseel aur raqam likho","Download karo ya Copy karke Notes me save kar lo.","⬇ Backup File Download Karo","Backup file select karo","Select File Restore Karo","Ya backup text paste karo","Paste Wala Restore Karo","Download request bhej di."],
+ur:["← واپس","🔑 کوڈ","🔄 نیا کوڈ","+ نیا","🔍 کھاتہ تلاش کریں...","ترمیم چھپائیں","ترمیم دکھائیں","+ نیا کھاتہ","⬇ بیک اپ","⬆ بحال کریں","تاریخ","تفصیل","رقم","اضافی","باقی","منسوخ","بند کریں","کھاتے کا نام","نام لکھیں","محفوظ کریں","اندراج شامل کریں","اندراج بدلیں","کرنسی","+ لینا","- دینا","بیک اپ کاپی کریں","پن بھول گئے؟","کھولیں","پن بنائیں","کل","آخری بیلنس","اندراج","بدلیں","حذف","اپنا 6 ہندسوں کا پن ڈالیں","اپنا 6 ہندسوں کا پن بنائیں","پن دوبارہ ڈالیں","نیا 6 ہندسوں کا پن بنائیں","موجودہ پن ڈالیں","اپنا ریکوری کوڈ ڈالیں","پن غلط ہے","ریکوری کوڈ غلط ہے","6 ہندسوں کا پن ڈالیں","پن مل نہیں رہا","نام لکھیں","کھاتہ حذف کریں؟","اندراج حذف کریں؟","کوئی اندراج نہیں","تفصیل اور رقم لکھیں","ڈاؤن لوڈ کریں یا کاپی کر کے نوٹس میں محفوظ کریں۔","⬇ بیک اپ فائل ڈاؤن لوڈ کریں","بیک اپ فائل منتخب کریں","منتخب فائل بحال کریں","یا بیک اپ متن چسپاں کریں","چسپاں والا بحال کریں","ڈاؤن لوڈ کی درخواست بھیج دی گئی۔"],
+ps:["← شاته","🔑 کوډ","🔄 نوی کوډ","+ نوی","🔍 حساب ولټوئ...","سمون پټ کړئ","سمون وښایئ","+ نوی حساب","⬇ بیک اپ","⬆ بېرته راوړئ","نېټه","تفصیل","مقدار","اضافي","پاتې","لغوه","بند کړئ","د حساب نوم","نوم ولیکئ","خوندي کړئ","ثبت زیات کړئ","ثبت بدل کړئ","اسعار","+ اخیستل","- ورکول","بیک اپ کاپي کړئ","پن مو هېر شو؟","خلاص کړئ","پن جوړ کړئ","ټول","وروستی بیلانس","ثبتونه","بدل کړئ","ړنګ کړئ","خپل 6 عددي پن واچوئ","خپل 6 عددي پن جوړ کړئ","پن بیا واچوئ","نوی 6 عددي پن جوړ کړئ","اوسنی پن واچوئ","خپل ریکوري کوډ واچوئ","پن غلط دی","ریکوري کوډ غلط دی","6 عددي پن واچوئ","پن برابر نه شو","نوم ولیکئ","حساب ړنګ شي؟","ثبت ړنګ شي؟","ثبت نشته","تفصیل او مقدار ولیکئ","ډاونلوډ کړئ یا کاپي کړئ","⬇ بیک اپ فایل ډاونلوډ کړئ","بیک اپ فایل وټاکئ","ټاکل شوی فایل بېرته راوړئ","یا بیک اپ متن کېږدئ","اېښودل شوی بېرته راوړئ","ډاونلوډ غوښتنه ولېږل شوه."],
+fa:["← برگشت","🔑 کد","🔄 کد جدید","+ جدید","🔍 جستجوی حساب...","پنهان کردن ویرایش","نمایش ویرایش","+ حساب جدید","⬇ پشتیبان","⬆ بازیابی","تاریخ","جزئیات","مبلغ","اضافی","باقی","لغو","بستن","نام حساب","نام را بنویسید","ذخیره","افزودن ثبت","ویرایش ثبت","ارز","+ گرفتن","- دادن","کپی پشتیبان","پین را فراموش کردید؟","باز کردن","ساختن پین","مجموع","بیلانس نهایی","ثبت","ویرایش","حذف","پین 6 رقمی خود را وارد کنید","پین 6 رقمی بسازید","پین را دوباره وارد کنید","پین 6 رقمی جدید بسازید","پین فعلی را وارد کنید","کد بازیابی خود را وارد کنید","پین اشتباه است","کد بازیابی اشتباه است","پین 6 رقمی وارد کنید","پین برابر نشد","نام را بنویسید","حساب حذف شود؟","ثبت حذف شود؟","ثبتی نیست","جزئیات و مبلغ را بنویسید","دانلود کنید یا کپی کرده در یادداشت ذخیره کنید۔","⬇ دانلود فایل پشتیبان","فایل پشتیبان را انتخاب کنید","بازیابی فایل انتخابی","یا متن پشتیبان را بچسبانید","بازیابی چسبانده","درخواست دانلود ارسال شد."],
+ar:["← رجوع","🔑 الرمز","🔄 رمز جديد","+ جديد","🔍 بحث...","إخفاء التعديل","إظهار التعديل","+ حساب جديد","⬇ نسخة احتياطية","⬆ استعادة","التاريخ","التفاصيل","المبلغ","إضافي","المتبقي","إلغاء","إغلاق","اسم الحساب","اكتب الاسم","حفظ","إضافة قيد","تعديل قيد","العملة","+ أخذ","- إعطاء","نسخ النسخة","نسيت الرقم السري؟","فتح","إنشاء الرقم","المجموع","الرصيد النهائي","قيود","تعديل","حذف","أدخل رقمك السري 6 أرقام","اصنع رقمك السري 6 أرقام","أدخل الرقم مرة أخرى","اصنع رقماً جديداً 6 أرقام","أدخل الرقم الحالي","أدخل رمز الاستعادة الخاص بك","الرقم خطأ","رمز الاستعادة خطأ","أدخل 6 أرقام","الرقم غير متطابق","اكتب الاسم","حذف الحساب؟","حذف القيد؟","لا يوجد قيد","اكتب التفاصيل والمبلغ","نزّل أو انسخ واحفظ في الملاحظات۔","⬇ تنزيل ملف النسخة","اختر ملف النسخة","استعادة الملف المختار","أو الصق نص النسخة","استعادة الملصق","تم إرسال طلب التنزيل."],
+hi:["← वापस","🔑 कोड","🔄 नया कोड","+ नया","🔍 खाता खोजें...","एडिट छिपाएं","एडिट दिखाएं","+ नया खाता","⬇ बैकअप","⬆ रिस्टोर","तारीख","विवरण","राशि","अतिरिक्त","बाकी","रद्द करें","बंद करें","खाते का नाम","नाम लिखें","सहेजें","एंट्री जोड़ें","एंट्री बदलें","मुद्रा","+ लेना","- देना","बैकअप कॉपी करें","पिन भूल गए?","खोलें","पिन बनाएं","कुल","अंतिम बैलेंस","एंट्री","बदलें","हटाएं","अपना 6 अंकों का पिन डालें","अपना 6 अंकों का पिन बनाएं","पिन दोबारा डालें","नया 6 अंकों का पिन बनाएं","मौजूदा पिन डालें","अपना रिकवरी कोड डालें","पिन गलत है","रिकवरी कोड गलत है","6 अंकों का पिन डालें","पिन मेल नहीं खाया","नाम लिखें","खाता हटाएं?","एंट्री हटाएं?","कोई एंट्री नहीं","विवरण और राशि लिखें","डाउनलोड करें या कॉपी करके नोट्स में सहेजें।","⬇ बैकअप फाइल डाउनलोड करें","बैकअप फाइल चुनें","चुनी फाइल रिस्टोर करें","या बैकअप टेक्स्ट चिपकाएं","चिपकाया रिस्टोर करें","डाउनलोड अनुरोध भेजा गया।"],
+tr:["← Geri","🔑 Kod","🔄 Yeni Kod","+ Yeni","🔍 Hesap ara...","Düzenlemeyi Gizle","Düzenlemeyi Göster","+ Yeni Hesap","⬇ Yedek","⬆ Geri Yükle","Tarih","Detay","Tutar","Ekstra","Kalan","İptal","Kapat","Hesap Adı","İsim yazın","Kaydet","Kayıt Ekle","Kayıt Düzenle","Para Birimi","+ Almak","- Vermek","Yedeği Kopyala","PIN'i unuttunuz mu?","Aç","PIN Oluştur","TOPLAM","SON BAKİYE","kayıt","Düzenle","Sil","6 haneli PIN'inizi girin","6 haneli PIN oluşturun","PIN'i tekrar girin","Yeni 6 haneli PIN oluşturun","Mevcut PIN'i girin","Kurtarma Kodunuzu girin","PIN yanlış","Kurtarma Kodu yanlış","6 haneli PIN girin","PIN uyuşmadı","İsim yazın","Hesap silinsin mi?","Kayıt silinsin mi?","Kayıt yok","Detay ve tutar yazın","İndirin veya kopyalayıp notlara kaydedin.","⬇ Yedek Dosyasını İndir","Yedek dosyası seçin","Seçilen Dosyayı Geri Yükle","Veya yedek metni yapıştırın","Yapıştırılanı Geri Yükle","İndirme talebi gönderildi."],
+de:["← Zurück","🔑 Code","🔄 Neuer Code","+ Neu","🔍 Konto suchen...","Bearbeiten ausblenden","Bearbeiten anzeigen","+ Neues Konto","⬇ Sicherung","⬆ Wiederherstellen","Datum","Details","Betrag","Extra","Rest","Abbrechen","Schließen","Kontoname","Name eingeben","Speichern","Eintrag hinzufügen","Eintrag bearbeiten","Währung","+ Nehmen","- Geben","Sicherung kopieren","PIN vergessen?","Entsperren","PIN erstellen","GESAMT","ENDSALDO","Einträge","Bearbeiten","Löschen","6-stellige PIN eingeben","6-stellige PIN erstellen","PIN erneut eingeben","Neue 6-stellige PIN erstellen","Aktuelle PIN eingeben","Wiederherstellungscode eingeben","PIN falsch","Code falsch","6-stellige PIN eingeben","PIN stimmt nicht überein","Name schreiben","Konto löschen?","Eintrag löschen?","Kein Eintrag","Details und Betrag schreiben","Herunterladen oder kopieren und in Notizen speichern.","⬇ Sicherungsdatei herunterladen","Sicherungsdatei wählen","Gewählte Datei wiederherstellen","Oder Sicherungstext einfügen","Eingefügtes wiederherstellen","Download-Anfrage gesendet."],
+fr:["← Retour","🔑 Code","🔄 Nouveau code","+ Nouveau","🔍 Rechercher...","Masquer modifier","Afficher modifier","+ Nouveau compte","⬇ Sauvegarde","⬆ Restaurer","Date","Détails","Montant","Extra","Restant","Annuler","Fermer","Nom du compte","Écrire le nom","Enregistrer","Ajouter une entrée","Modifier l'entrée","Devise","+ Prendre","- Donner","Copier la sauvegarde","PIN oublié ?","Déverrouiller","Créer le PIN","TOTAL","SOLDE FINAL","entrées","Modifier","Supprimer","Entrez votre PIN à 6 chiffres","Créez votre PIN à 6 chiffres","Entrez le PIN à nouveau","Créez un nouveau PIN à 6 chiffres","Entrez le PIN actuel","Entrez votre code de récupération","PIN incorrect","Code incorrect","Entrez un PIN à 6 chiffres","PIN non identique","Écrire le nom","Supprimer le compte ?","Supprimer l'entrée ?","Aucune entrée","Écrire détails et montant","Téléchargez ou copiez et enregistrez dans les notes.","⬇ Télécharger la sauvegarde","Choisir le fichier de sauvegarde","Restaurer le fichier choisi","Ou coller le texte de sauvegarde","Restaurer le collé","Demande de téléchargement envoyée."],
+es:["← Atrás","🔑 Código","🔄 Código nuevo","+ Nuevo","🔍 Buscar cuenta...","Ocultar editar","Mostrar editar","+ Nueva cuenta","⬇ Copia","⬆ Restaurar","Fecha","Detalles","Cantidad","Extra","Restante","Cancelar","Cerrar","Nombre de cuenta","Escribir nombre","Guardar","Añadir registro","Editar registro","Moneda","+ Tomar","- Dar","Copiar copia","¿Olvidaste el PIN?","Desbloquear","Crear PIN","TOTAL","SALDO FINAL","registros","Editar","Eliminar","Ingresa tu PIN de 6 dígitos","Crea tu PIN de 6 dígitos","Ingresa el PIN otra vez","Crea un PIN nuevo de 6 dígitos","Ingresa el PIN actual","Ingresa tu código de recuperación","PIN incorrecto","Código incorrecto","Ingresa PIN de 6 dígitos","PIN no coincide","Escribir nombre","¿Eliminar cuenta?","¿Eliminar registro?","Sin registros","Escribir detalles y cantidad","Descarga o copia y guarda en notas.","⬇ Descargar archivo de copia","Seleccionar archivo de copia","Restaurar archivo seleccionado","O pegar texto de copia","Restaurar pegado","Solicitud de descarga enviada."],
+ru:["← Назад","🔑 Код","🔄 Новый код","+ Новый","🔍 Поиск счёта...","Скрыть правку","Показать правку","+ Новый счёт","⬇ Резерв","⬆ Восстановить","Дата","Детали","Сумма","Дополнительно","Остаток","Отмена","Закрыть","Название счёта","Введите имя","Сохранить","Добавить запись","Изменить запись","Валюта","+ Взять","- Дать","Копировать резерв","Забыли PIN?","Открыть","Создать PIN","ИТОГО","ИТОГОВЫЙ БАЛАНС","записей","Изменить","Удалить","Введите PIN из 6 цифр","Создайте PIN из 6 цифр","Введите PIN ещё раз","Создайте новый PIN из 6 цифр","Введите текущий PIN","Введите код восстановления","PIN неверный","Код неверный","Введите PIN из 6 цифр","PIN не совпал","Введите имя","Удалить счёт?","Удалить запись?","Нет записей","Введите детали и сумму","Скачайте или скопируйте и сохраните в заметках.","⬇ Скачать файл резерва","Выбрать файл резерва","Восстановить выбранный файл","Или вставить текст резерва","Восстановить вставленное","Запрос на скачивание отправлен."],
+zh:["← 返回","🔑 代码","🔄 新代码","+ 新建","🔍 搜索账户...","隐藏编辑","显示编辑","+ 新账户","⬇ 备份","⬆ 恢复","日期","详情","金额","额外","剩余","取消","关闭","账户名称","输入姓名","保存","添加记录","编辑记录","货币","+ 收取","- 给予","复制备份","忘记PIN？","解锁","创建PIN","总计","最终余额","记录","编辑","删除","输入6位PIN","创建6位PIN","再次输入PIN","创建新6位PIN","输入当前PIN","输入恢复代码","PIN错误","恢复代码错误","输入6位PIN","PIN不一致","输入姓名","删除账户？","删除记录？","没有记录","输入详情和金额","下载或复制并保存到备忘录。","⬇ 下载备份文件","选择备份文件","恢复所选文件","或粘贴备份文本","恢复粘贴内容","下载请求已发送。"],
+ja:["← 戻る","🔑 コード","🔄 新しいコード","+ 新規","🔍 検索...","編集削除を隠す","編集削除を表示","+ 新規作成","⬇ バックアップ","⬆ 復元","日付","詳細","金額","追加","残高","キャンセル","閉じる","名前","名前を入力","保存","記録追加","記録編集","通貨","+ 取る","- 与える","コピー","PINを忘れた？","ロック解除","PIN作成","合計","最終残高","記録","編集","削除","6桁のPINを入力","6桁のPINを作成","PINを再入力","新しい6桁PINを作成","現在のPINを入力","復元コードを入力","PINが違います","コードが違います","6桁PINを入力","PINが一致しません","名前を入力","削除しますか？","削除しますか？","記録なし","詳細と金額を入力","メモに保存してください。","⬇ バックアップをダウンロード","ファイルを選択","選択ファイルを復元","またはテキストを貼り付け","貼り付けて復元","ダウンロード要求を送信しました。"],
+ko:["← 뒤로","🔑 코드","🔄 새 코드","+ 새로","🔍 검색...","편집/삭제 숨기기","편집/삭제 표시","+ 새 계정","⬇ 백업","⬆ 복원","날짜","세부","금액","추가","잔액","취소","닫기","계정 이름","이름 입력","저장","항목 추가","항목 편집","통화","+ 받기","- 주기","백업 복사","PIN 분실?","잠금 해제","PIN 생성","합계","최종 잔액","항목","편집","삭제","6자리 PIN 입력","6자리 PIN 생성","PIN 다시 입력","새 6자리 PIN 생성","현재 PIN 입력","복구 코드 입력","잘못된 PIN","잘못된 코드","6자리 PIN 입력","PIN 불일치","이름 입력","삭제할까요?","삭제할까요?","항목 없음","세부 및 금액 입력","메모에 저장하세요.","⬇ 백업 다운로드","파일 선택","선택 파일 복원","또는 텍스트 붙여넣기","붙여넣기 복원","다운로드 요청 전송됨."],
+it:["← Indietro","🔑 Codice","🔄 Nuovo codice","+ Nuovo","🔍 Cerca...","Nascondi modifica","Mostra modifica","+ Nuovo conto","⬇ Backup","⬆ Ripristina","Data","Dettagli","Importo","Extra","Rimanente","Annulla","Chiudi","Nome conto","Inserisci nome","Salva","Aggiungi voce","Modifica voce","Valuta","+ Prendi","- Dai","Copia backup","PIN dimenticato?","Sblocca","Crea PIN","TOTALE","SALDO FINALE","voci","Modifica","Elimina","Inserisci PIN a 6 cifre","Crea PIN a 6 cifre","Reinserisci PIN","Crea nuovo PIN a 6 cifre","Inserisci PIN attuale","Inserisci codice recupero","PIN errato","Codice errato","Inserisci PIN a 6 cifre","PIN non corrisponde","Scrivi nome","Eliminare?","Eliminare?","Nessuna voce","Scrivi dettagli e importo","Salva nelle note.","⬇ Scarica backup","Seleziona file","Ripristina file","O incolla testo","Ripristina incollato","Richiesta download inviata."],
+pt:["← Voltar","🔑 Código","🔄 Novo código","+ Novo","🔍 Pesquisar...","Ocultar edição","Mostrar edição","+ Nova conta","⬇ Backup","⬆ Restaurar","Data","Detalhes","Valor","Extra","Restante","Cancelar","Fechar","Nome da conta","Digite o nome","Salvar","Adicionar registro","Editar registro","Moeda","+ Receber","- Dar","Copiar backup","Esqueceu o PIN?","Desbloquear","Criar PIN","TOTAL","SALDO FINAL","registros","Editar","Excluir","Digite PIN de 6 dígitos","Crie PIN de 6 dígitos","Digite PIN novamente","Crie novo PIN de 6 dígitos","Digite PIN atual","Digite código de recuperação","PIN incorreto","Código incorreto","Digite PIN de 6 dígitos","PIN não confere","Digite nome","Excluir?","Excluir?","Sem registros","Digite detalhes e valor","Salve nas notas.","⬇ Baixar backup","Selecionar arquivo","Restaurar arquivo","Ou cole o texto","Restaurar colado","Solicitação de download enviada."],
+id:["← Kembali","🔑 Kode","🔄 Kode Baru","+ Baru","🔍 Cari...","Sembunyikan edit","Tampilkan edit","+ Akun Baru","⬇ Cadangan","⬆ Pulihkan","Tanggal","Detail","Jumlah","Ekstra","Sisa","Batal","Tutup","Nama akun","Masukkan nama","Simpan","Tambah entri","Edit entri","Mata uang","+ Ambil","- Beri","Salin cadangan","Lupa PIN?","Buka","Buat PIN","TOTAL","SALDO AKHIR","entri","Edit","Hapus","Masukkan PIN 6 digit","Buat PIN 6 digit","Masukkan PIN lagi","Buat PIN baru 6 digit","Masukkan PIN saat ini","Masukkan kode pemulihan","PIN salah","Kode salah","Masukkan PIN 6 digit","PIN tidak cocok","Tulis nama","Hapus?","Hapus?","Tidak ada entri","Tulis detail dan jumlah","Simpan di catatan.","⬇ Unduh cadangan","Pilih file","Pulihkan file","Atau tempel teks","Pulihkan tempelan","Permintaan unduhan dikirim."],
+nl:["← Terug","🔑 Code","🔄 Nieuwe code","+ Nieuw","🔍 Zoeken...","Bewerken verbergen","Bewerken tonen","+ Nieuw account","⬇ Back-up","⬆ Herstellen","Datum","Details","Bedrag","Extra","Resterend","Annuleren","Sluiten","Accountnaam","Voer naam in","Opslaan","Item toevoegen","Item bewerken","Valuta","+ Nemen","- Geven","Back-up kopiëren","PIN vergeten?","Ontgrendelen","PIN maken","TOTAAL","EINDSALDO","items","Bewerken","Verwijderen","Voer 6-cijferige PIN in","Maak 6-cijferige PIN","Voer PIN opnieuw in","Maak nieuwe 6-cijferige PIN","Voer huidige PIN in","Voer herstelcode in","Verkeerde PIN","Verkeerde code","Voer 6-cijferige PIN in","PIN komt niet overeen","Schrijf naam","Verwijderen?","Verwijderen?","Geen items","Schrijf details en bedrag","Bewaar in notities.","⬇ Back-up downloaden","Selecteer bestand","Herstel geselecteerd","Of plak tekst","Herstel geplakt","Downloadverzoek verzonden."],
+ms:["← Kembali","🔑 Kod","🔄 Kod Baru","+ Baru","🔍 Cari...","Sembunyikan edit","Tunjukkan edit","+ Akaun Baru","⬇ Sandaran","⬆ Pulihkan","Tarikh","Butiran","Jumlah","Tambahan","Baki","Batal","Tutup","Nama akaun","Masukkan nama","Simpan","Tambah entri","Edit entri","Mata wang","+ Ambil","- Beri","Salin sandaran","Lupa PIN?","Buka","Buat PIN","JUMLAH","BAKI AKHIR","entri","Edit","Padam","Masukkan PIN 6 digit","Buat PIN 6 digit","Masukkan PIN semula","Buat PIN baru 6 digit","Masukkan PIN semasa","Masukkan kod pemulihan","PIN salah","Kod salah","Masukkan PIN 6 digit","PIN tidak sepadan","Tulis nama","Padam?","Padam?","Tiada entri","Tulis butiran dan jumlah","Simpan dalam nota.","⬇ Muat turun sandaran","Pilih fail","Pulihkan fail","Atau tampal teks","Pulihkan tampalan","Permintaan muat turun dihantar."],
+bn:["← ফিরে","🔑 কোড","🔄 নতুন কোড","+ নতুন","🔍 খুঁজুন...","এডিট লুকান","এডিট দেখান","+ নতুন খাতা","⬇ ব্যাকআপ","⬆ রিস্টোর","তারিখ","বিবরণ","পরিমাণ","অতিরিক্ত","বাকি","বাতিল","বন্ধ","খাতার নাম","নাম লিখুন","সংরক্ষণ","এন্ট্রি যোগ","এন্ট্রি সম্পাদনা","মুদ্রা","+ নেওয়া","- দেওয়া","ব্যাকআপ কপি","পিন ভুলে গেছেন?","খুলুন","পিন তৈরি","মোট","চূড়ান্ত ব্যালেন্স","এন্ট্রি","সম্পাদনা","মুছুন","৬ ডিজিট পিন দিন","৬ ডিজিট পিন তৈরি","পিন আবার দিন","নতুন ৬ ডিজিট পিন","বর্তমান পিন দিন","রিকভারি কোড দিন","ভুল পিন","ভুল কোড","৬ ডিজিট পিন দিন","পিন মেলেনি","নাম লিখুন","মুছবেন?","মুছবেন?","কোনো এন্ট্রি নেই","বিবরণ ও পরিমাণ লিখুন","নোটে সংরক্ষণ করুন।","⬇ ব্যাকআপ ডাউনলোড","ফাইল নির্বাচন","নির্বাচিত ফাইল রিস্টোর","বা টেক্সট পেস্ট","পেস্ট রিস্টোর","ডাউনলোড অনুরোধ পাঠানো হয়েছে।"],
+sw:["← Nyuma","🔑 Msimbo","🔄 Msimbo Mpya","+ Mpya","🔍 Tafuta...","Ficha hariri","Onyesha hariri","+ Akaunti Mpya","⬇ Nakala","⬆ Rejesha","Tarehe","Maelezo","Kiasi","Ziada","Salio","Ghairi","Funga","Jina la akaunti","Weka jina","Hifadhi","Ongeza ingizo","Hariri ingizo","Sarafu","+ Chukua","- Toa","Nakili nakala","Umesahau PIN?","Fungua","Unda PIN","JUMLA","SALIO LA MWISHO","ingizo","Hariri","Futa","Weka PIN ya tarakimu 6","Unda PIN ya tarakimu 6","Weka PIN tena","Unda PIN mpya ya tarakimu 6","Weka PIN ya sasa","Weka msimbo wa urejeshaji","PIN si sahihi","Msimbo si sahihi","Weka PIN ya tarakimu 6","PIN hailingani","Andika jina","Futa?","Futa?","Hakuna ingizo","Andika maelezo na kiasi","Hifadhi kwenye madokezo.","⬇ Pakua nakala","Chagua faili","Rejesha faili","Au bandika maandishi","Rejesha bandiko","Ombi la kupakua limetumwa."],
+th:["← กลับ","🔑 รหัส","🔄 รหัสใหม่","+ ใหม่","🔍 ค้นหา...","ซ่อนแก้ไข","แสดงแก้ไข","+ บัญชีใหม่","⬇ สำรอง","⬆ กู้คืน","วันที่","รายละเอียด","จำนวน","เพิ่มเติม","คงเหลือ","ยกเลิก","ปิด","ชื่อบัญชี","ใส่ชื่อ","บันทึก","เพิ่มรายการ","แก้ไขรายการ","สกุลเงิน","+ รับ","- ให้","คัดลอกสำรอง","ลืม PIN?","ปลดล็อก","สร้าง PIN","รวม","ยอดสุดท้าย","รายการ","แก้ไข","ลบ","ใส่ PIN 6 หลัก","สร้าง PIN 6 หลัก","ใส่ PIN อีกครั้ง","สร้าง PIN ใหม่ 6 หลัก","ใส่ PIN ปัจจุบัน","ใส่รหัสกู้คืน","PIN ผิด","รหัสผิด","ใส่ PIN 6 หลัก","PIN ไม่ตรง","ใส่ชื่อ","ลบ?","ลบ?","ไม่มีรายการ","ใส่รายละเอียดและจำนวน","บันทึกในโน้ต","⬇ ดาวน์โหลดสำรอง","เลือกไฟล์","กู้คืนไฟล์","หรือวางข้อความ","กู้คืนที่วาง","ส่งคำขอดาวน์โหลดแล้ว"]
 };
 const COUNTRIES=[
 ["Pakistan",[["urR","Roman Urdu"],["ur","اردو"],["ps","پښتو"]]],
 ["Afghanistan",[["ps","پښتو"],["fa","دری"]]],
-["India",[["hi","हिन्दी"]]],["Iran",[["fa","فارسی"]]],
+["India",[["hi","हिन्दी"],["bn","বাংলা"]]],["Iran",[["fa","فارسی"]]],
 ["Saudi Arabia",[["ar","العربية"]]],["United Arab Emirates",[["ar","العربية"]]],
 ["Turkey",[["tr","Türkçe"]]],["United States of America",[["en","English"]]],
 ["United Kingdom",[["en","English"]]],["Canada",[["en","English"],["fr","Français"]]],
 ["Australia",[["en","English"]]],["Germany",[["de","Deutsch"]]],
 ["France",[["fr","Français"]]],["Spain",[["es","Español"]]],
-["Russia",[["ru","Русский"]]],["China",[["zh","中文"]]]
+["Italy",[["it","Italiano"]]],["Portugal",[["pt","Português"]]],
+["Brazil",[["pt","Português"]]],["Russia",[["ru","Русский"]]],
+["China",[["zh","中文"]]],["Japan",[["ja","日本語"]]],
+["South Korea",[["ko","한국어"]]],["Indonesia",[["id","Bahasa Indonesia"]]],
+["Malaysia",[["ms","Bahasa Melayu"]]],["Netherlands",[["nl","Nederlands"]]],
+["Bangladesh",[["bn","বাংলা"]]],["Kenya",[["sw","Kiswahili"]]],
+["Thailand",[["th","ไทย"]]]
 ];
 let langKey=localStorage.getItem(LANG)||"Pakistan|urR";
 let lang=langKey.split("|")[1]||"urR";
@@ -196,40 +186,35 @@ function buildLang(){
  $("langSel").value=langKey;
  if($("langSel").selectedIndex<0){langKey="Pakistan|urR";lang="urR";$("langSel").value=langKey}
 }
-function setLang(v){langKey=v;lang=v.split("|")[1];localStorage.setItem(LANG,v);applyLang()}
+function setLang(v){langKey=v;lang=v.split("|")[1];localStorage.setItem(LANG,v);applyLang();pinTexts()}
 function setTxt(id,i){$(id).textContent=t(i)}
 function setCls(cls,i){document.querySelectorAll("."+cls).forEach(e=>e.textContent=t(i))}
 function applyLang(){
- document.dir=["ur","ps","fa","ar"].includes(lang)?"rtl":"ltr";
+ document.dir=["ur","ps","fa","ar","bn"].includes(lang)?"rtl":"ltr";
  setTxt("backBtn",0);setTxt("backFab",0);setTxt("btnCode",1);setTxt("btnNewCode",2);setTxt("btnNew",3);
  $("search").placeholder=t(4);
  let et=showEdit?t(5):t(6);$("editToggle").textContent=et;$("editToggleList").textContent=et;
  setTxt("btnAddKhata",7);setTxt("btnBackup1",8);setTxt("btnRestore1",9);
- setTxt("btnShare",10);setTxt("btnPrint",11);
- setCls("thDate",12);setCls("thDetails",13);setCls("thAmount",14);setCls("thExtra",15);setCls("thRemaining",16);
- setTxt("shareTitle",17);setTxt("btnSharePic",17);setTxt("btnLast30",18);setTxt("btnAll",19);setTxt("customTxt",20);
- setTxt("fromTxt",21);setTxt("toTxt",22);setTxt("shareNote",23);setCls("cancelBtn",24);setCls("closeBtn",25);
- setTxt("btnClosePrint",0);setTxt("personTitle",26);$("personName").placeholder=t(27);
- setTxt("savePersonBtn",28);setTxt("saveEntryBtn",28);setTxt("curLabel",31);
- setTxt("btnPlus",32);setTxt("btnMinus",33);setTxt("backupTitle",8);setTxt("backupNote",34);
- setTxt("btnDownload",35);setTxt("btnCopy",36);setTxt("restoreTitle",9);setTxt("restoreFileLabel",37);
- setTxt("btnRestoreFile",38);setTxt("pasteLabel",39);$("restoreText").placeholder=t(39);
- setTxt("btnRestorePaste",40);setTxt("forgot",41);setTxt("btnDoPrint",49);
- $("entryTitle").textContent=editIndex>=0?t(30):t(29);
+ setCls("thDate",10);setCls("thDetails",11);setCls("thAmount",12);setCls("thExtra",13);setCls("thRemaining",14);
+ setCls("cancelBtn",15);setCls("closeBtn",16);setTxt("personTitle",17);$("personName").placeholder=t(18);
+ setTxt("savePersonBtn",19);setTxt("saveEntryBtn",19);$("entryTitle").textContent=editIndex>=0?t(21):t(20);
+ setTxt("curLabel",22);setTxt("btnPlus",23);setTxt("btnMinus",24);setTxt("btnCopy",25);
+ setTxt("forgot",26);setTxt("btnDownload",50);setTxt("restoreFileLabel",51);setTxt("btnRestoreFile",52);
+ setTxt("pasteLabel",53);setTxt("btnRestorePaste",54);$("backupNote").textContent=t(49);
  pinTexts();renderList();if(curId!==null)renderDetail();
 }
 function pinTexts(){
  let has=localStorage.getItem(PIN);
- if(mode==="recovery")$("pinTitle").textContent=t(55);
- else if(mode==="create")$("pinTitle").textContent=has?t(53):t(51);
- else if(mode==="confirm")$("pinTitle").textContent=t(52);
- else if(mode==="verify")$("pinTitle").textContent=t(54);
- else $("pinTitle").textContent=t(50);
- $("pinAction").textContent=(mode==="create"&&!has)?t(43):t(42);
+ if(mode==="unlock"){ $("pinTitle").textContent=t(34); $("pinAction").textContent=t(27); $("pinInput").maxLength=6; }
+ else if(mode==="create"){ $("pinTitle").textContent=has?t(37):t(35); $("pinAction").textContent=t(28); $("pinInput").maxLength=6; }
+ else if(mode==="confirm"){ $("pinTitle").textContent=t(36); $("pinAction").textContent=t(19); $("pinInput").maxLength=6; }
+ else if(mode==="recovery"){ $("pinTitle").textContent=t(39); $("pinAction").textContent=t(27); $("pinInput").maxLength=12; }
+ else if(mode==="rec_create"){ $("pinTitle").textContent=t(39)+" (4-12)"; $("pinAction").textContent=t(19); $("pinInput").maxLength=12; }
+ else if(mode==="rec_confirm"){ $("pinTitle").textContent=t(36)+" (Recovery Code)"; $("pinAction").textContent=t(19); $("pinInput").maxLength=12; }
+ else if(mode==="verify"){ $("pinTitle").textContent=t(38); $("pinAction").textContent=t(27); $("pinInput").maxLength=6; }
+ else if(mode==="new_rec"){ $("pinTitle").textContent=t(39)+" (4-12)"; $("pinAction").textContent=t(19); $("pinInput").maxLength=12; }
+ else if(mode==="new_rec_confirm"){ $("pinTitle").textContent=t(36)+" (Recovery Code)"; $("pinAction").textContent=t(19); $("pinInput").maxLength=12; }
 }
-const CUR=`EUR Euro|USD US Dollar|GBP British Pound|PKR Pakistani Rupee|AFN Afghan Afghani|INR Indian Rupee|AED UAE Dirham|SAR Saudi Riyal|QAR Qatar Riyal|KWD Kuwait Dinar|OMR Oman Rial|BHD Bahrain Dinar|TRY Turkish Lira|CNY Chinese Yuan|JPY Japanese Yen|CAD Canadian Dollar|AUD Australian Dollar|CHF Swiss Franc|SEK Swedish Krona|NOK Norwegian Krone|DKK Danish Krone|PLN Polish Zloty|CZK Czech Koruna|HUF Hungarian Forint|RON Romanian Leu|BGN Bulgarian Lev|RUB Russian Ruble|UAH Ukrainian Hryvnia|BYN Belarus Ruble|MDL Moldovan Leu|RSD Serbian Dinar|BAM Bosnia Mark|MKD Macedonian Denar|ALL Albanian Lek|ISK Iceland Krona|GEL Georgian Lari|AMD Armenian Dram|AZN Azerbaijan Manat|KZT Kazakh Tenge|UZS Uzbek Som|TJS Tajik Somoni|TMT Turkmen Manat|KGS Kyrgyz Som|IRR Iranian Rial|IQD Iraqi Dinar|SYP Syrian Pound|LBP Lebanese Pound|JOD Jordan Dinar|ILS Israeli Shekel|EGP Egyptian Pound|LYD Libyan Dinar|TND Tunisian Dinar|DZD Algerian Dinar|MAD Moroccan Dirham|SDG Sudanese Pound|ETB Ethiopian Birr|KES Kenyan Shilling|UGX Ugandan Shilling|TZS Tanzanian Shilling|NGN Nigerian Naira|GHS Ghana Cedi|ZAR South African Rand|AOA Angolan Kwanza|ZMW Zambian Kwacha|MZN Mozambique Metical|BWP Botswana Pula|NAD Namibian Dollar|MUR Mauritius Rupee|SCR Seychelles Rupee|RWF Rwandan Franc|SOS Somali Shilling|BDT Bangladeshi Taka|LKR Sri Lanka Rupee|NPR Nepal Rupee|BTN Bhutan Ngultrum|MVR Maldives Rufiyaa|MMK Myanmar Kyat|THB Thai Baht|VND Vietnam Dong|IDR Indonesian Rupiah|MYR Malaysian Ringgit|SGD Singapore Dollar|PHP Philippine Peso|KRW South Korean Won|TWD Taiwan Dollar|HKD Hong Kong Dollar|KHR Cambodia Riel|LAK Laos Kip|BND Brunei Dollar|MNT Mongolian Tugrik|FJD Fiji Dollar|NZD New Zealand Dollar|MXN Mexican Peso|BRL Brazilian Real|ARS Argentine Peso|CLP Chilean Peso|COP Colombian Peso|PEN Peruvian Sol|UYU Uruguay Peso|PYG Paraguay Guarani|BOB Bolivian Boliviano|VES Venezuela Bolivar|TTD Trinidad Dollar|JMD Jamaican Dollar|GTQ Guatemala Quetzal|CRC Costa Rica Colon|PAB Panama Balboa|DOP Dominican Peso|CUP Cuban Peso|XCD East Caribbean Dollar|KYD Cayman Dollar|GIP Gibraltar Pound`;
-$("currency").innerHTML=CUR.split("|").map(s=>{let i=s.indexOf(" ");return '<option value="'+s.slice(0,i)+'">'+s+'</option>'}).join("");
-$("currency").value="PKR";
 function setSign(s){sign=s;$("btnPlus").className=s>0?"onP":"";$("btnMinus").className=s<0?"onM":""}
 function fmt(n){n=Number(n);return (n>0?"+":n<0?"-":"")+Math.abs(n).toLocaleString("en-US")}
 function save(){localStorage.setItem(KEY,JSON.stringify(data))}
@@ -240,68 +225,78 @@ function person(id){return data.persons.find(p=>p.id==id)}
 function totals(p){let o={};p.tx.forEach(x=>o[x[4]]=(o[x[4]]||0)+Number(x[2]));return o}
 function totalText(p){let o=totals(p),k=Object.keys(o);return k.length?k.map(c=>fmt(o[c])+" "+c).join(" | "):"0 PKR"}
 function amtHtml(n,cur){return '<span class="'+(Number(n)<0?"minus":"plus")+'">'+fmt(n)+" "+esc(cur)+"</span>"}
-function toggleEdit(){showEdit=!showEdit;applyLang()}
+function toggleEdit(){showEdit=!showEdit;applyLang();renderList();if(curId!==null)renderDetail()}
 function initPin(){
- let has=localStorage.getItem(PIN);mode=has?"unlock":"create";
- $("pinInput").maxLength=6;$("pinInput").value="";$("pinMsg").textContent="";
+ let has=localStorage.getItem(PIN);mode=has?"unlock":"create";firstPin="";firstRec="";afterPinAction=null;
+ $("pinInput").value="";$("pinMsg").textContent="";
  $("forgot").style.display=has?"block":"none";$("pinGate").style.display="flex";pinTexts();
 }
 function submitPin(){
- let v=$("pinInput").value.trim();
+ let v=$("pinInput").value.trim();$("pinMsg").textContent="";
  if(mode==="recovery"){
-  if(v!==localStorage.getItem(REC)){$("pinMsg").textContent=t(57);return}
-  mode="create";firstPin="";$("pinInput").maxLength=6;$("pinInput").value="";$("pinMsg").textContent="";pinTexts();return;
- }
- if(!/^\d{6}$/.test(v)){$("pinMsg").textContent=t(58);return}
- if(mode==="create"){firstPin=v;mode="confirm";$("pinInput").value="";pinTexts();return}
- if(mode==="confirm"){
-  if(v!==firstPin){$("pinMsg").textContent=t(59);initPin();return}
-  localStorage.setItem(PIN,v);$("pinGate").style.display="none";
-  if(!localStorage.getItem(REC))setRecovery(false);return;
- }
- if(mode==="verify"){
-  if(v!==localStorage.getItem(PIN)){$("pinMsg").textContent=t(56);return}
+  let rec=localStorage.getItem(REC);
+  if(!rec||v!==rec){$("pinMsg").textContent=t(41);return}
   mode="create";firstPin="";$("pinInput").value="";pinTexts();return;
  }
- if(v!==localStorage.getItem(PIN)){$("pinMsg").textContent=t(56);$("pinInput").value="";return}
+ if(mode==="rec_create"||mode==="new_rec"){
+  if(v.length<4||v.length>12){$("pinMsg").textContent=t(42);return}
+  firstRec=v;mode=(mode==="rec_create")?"rec_confirm":"new_rec_confirm";$("pinInput").value="";pinTexts();return;
+ }
+ if(mode==="rec_confirm"||mode==="new_rec_confirm"){
+  if(v!==firstRec){$("pinMsg").textContent=t(43);mode=(mode==="rec_confirm")?"rec_create":"new_rec";$("pinInput").value="";pinTexts();return}
+  localStorage.setItem(REC,v);$("pinGate").style.display="none";
+  if(mode==="new_rec_confirm"&&afterPinAction==="newRec"){afterPinAction=null;alert("Recovery Code ✓ "+v)}
+  mode="unlock";return;
+ }
+ if(!/^\d{6}$/.test(v)){$("pinMsg").textContent=t(42);return}
+ if(mode==="create"){firstPin=v;mode="confirm";$("pinInput").value="";pinTexts();return}
+ if(mode==="confirm"){
+  if(v!==firstPin){$("pinMsg").textContent=t(43);initPin();return}
+  localStorage.setItem(PIN,v);
+  if(!localStorage.getItem(REC)){mode="rec_create";firstRec="";$("pinInput").value="";pinTexts();}
+  else{$("pinGate").style.display="none";}
+  return;
+ }
+ if(mode==="verify"){
+  if(v!==localStorage.getItem(PIN)){$("pinMsg").textContent=t(40);return}
+  if(afterPinAction==="newRec"){afterPinAction=null;mode="new_rec";firstRec="";$("pinInput").value="";pinTexts();return}
+  if(afterPinAction==="showRec"){afterPinAction=null;$("pinGate").style.display="none";alert(t(1)+": "+(localStorage.getItem(REC)||"-"));return}
+  mode="create";firstPin="";$("pinInput").value="";pinTexts();return;
+ }
+ if(v!==localStorage.getItem(PIN)){$("pinMsg").textContent=t(40);$("pinInput").value="";return}
  $("pinGate").style.display="none";
 }
 function forgotPin(){
- if(!localStorage.getItem(REC)){alert(t(57));return}
- mode="recovery";$("pinInput").maxLength=8;$("pinInput").value="";$("forgot").style.display="none";pinTexts();
+ let rec=localStorage.getItem(REC);
+ if(!rec){mode="create";firstPin="";$("pinInput").value="";$("pinMsg").textContent="";$("forgot").style.display="none";pinTexts();return}
+ mode="recovery";$("pinInput").value="";$("pinMsg").textContent="";$("forgot").style.display="none";pinTexts();
 }
-function changePin(){mode="verify";$("pinInput").maxLength=6;$("pinInput").value="";$("forgot").style.display="none";$("pinGate").style.display="flex";pinTexts()}
+function changePin(){afterPinAction="changePin";mode="verify";$("pinInput").value="";$("pinMsg").textContent="";$("forgot").style.display="none";$("pinGate").style.display="flex";pinTexts()}
 function setRecovery(askPin){
- if(askPin&&prompt(t(54)+":")!==localStorage.getItem(PIN)){alert(t(56));return}
- let code=prompt(t(55)+":");if(code===null)return;code=code.trim();
- if(!/^\d{8}$/.test(code)){alert(t(55));return setRecovery(false)}
- if(prompt(t(55)+":")!==code){alert(t(59));return}
- localStorage.setItem(REC,code);alert(t(28)+" ✓ "+code);
+ if(askPin){afterPinAction="newRec";mode="verify";$("pinInput").value="";$("pinMsg").textContent="";$("forgot").style.display="none";$("pinGate").style.display="flex";pinTexts()}
+ else{mode="new_rec";firstRec="";$("pinInput").value="";$("pinMsg").textContent="";$("forgot").style.display="none";$("pinGate").style.display="flex";pinTexts()}
 }
-function showRecovery(){
- if(prompt(t(54)+":")!==localStorage.getItem(PIN)){alert(t(56));return}
- alert(t(1)+": "+(localStorage.getItem(REC)||"-"));
-}
+function showRecovery(){afterPinAction="showRec";mode="verify";$("pinInput").value="";$("pinMsg").textContent="";$("forgot").style.display="none";$("pinGate").style.display="flex";pinTexts()}
 function renderList(){
  let q=$("search").value.toLowerCase(),root=$("plist");root.innerHTML="";
  data.persons.filter(p=>p.name.toLowerCase().includes(q)).forEach(p=>{
   let d=document.createElement("div");d.className="person";
-  d.innerHTML='<div><div class="name">'+esc(p.name)+"</div><small>"+p.tx.length+" "+t(46)+"</small>"+
-  (showEdit?'<br><button class="small" onclick="event.stopPropagation();renamePerson('+p.id+')">'+t(47)+"</button>"+
-  '<button class="small danger" onclick="event.stopPropagation();delPerson('+p.id+')">'+t(48)+"</button>":"")+"</div>"+
+  d.innerHTML='<div><div class="name">'+esc(p.name)+"</div><small>"+p.tx.length+" "+t(31)+"</small>"+
+  (showEdit?'<br><button class="small" onclick="event.stopPropagation();renamePerson('+p.id+')">'+t(32)+"</button>"+
+  '<button class="small danger" onclick="event.stopPropagation();delPerson('+p.id+')">'+t(33)+"</button>":"")+"</div>"+
   '<div class="bal">'+esc(totalText(p))+"</div>";
   d.onclick=()=>openPerson(p.id);root.appendChild(d);
  });
  let g={};data.persons.forEach(p=>{let o=totals(p);for(let c in o)g[c]=(g[c]||0)+o[c]});
- $("allTotal").textContent=t(44)+": "+(Object.keys(g).length?Object.keys(g).map(c=>fmt(g[c])+" "+c).join(" | "):"0 PKR");
+ $("allTotal").textContent=t(29)+": "+(Object.keys(g).length?Object.keys(g).map(c=>fmt(g[c])+" "+c).join(" | "):"0 PKR");
 }
 function openNew(){$("personName").value="";openModal("mPerson")}
 function savePerson(){
- let n=$("personName").value.trim();if(!n)return alert(t(60));
+ let n=$("personName").value.trim();if(!n)return alert(t(44));
  data.persons.push({id:Date.now(),name:n,tx:[]});save();closeModal("mPerson");renderList();
 }
-function renamePerson(id){let p=person(id),n=prompt(t(26)+":",p.name);if(n&&n.trim()){p.name=n.trim();save();renderList()}}
-function delPerson(id){if(!confirm(t(61)))return;data.persons=data.persons.filter(p=>p.id!=id);save();renderList()}
+function renamePerson(id){let p=person(id),n=prompt(t(17)+":",p.name);if(n&&n.trim()){p.name=n.trim();save();renderList()}}
+function delPerson(id){if(!confirm(t(45)))return;data.persons=data.persons.filter(p=>p.id!=id);save();renderList()}
 function openPerson(id){
  curId=id;window.scrollTo(0,0);
  $("listView").classList.add("hidden");$("detailView").classList.remove("hidden");
@@ -316,84 +311,30 @@ function goHome(){
 function balances(p){let run={},bal=[];p.tx.forEach((x,i)=>{run[x[4]]=(run[x[4]]||0)+Number(x[2]);bal[i]=run[x[4]]});return bal}
 function renderDetail(){
  let p=person(curId);if(!p)return;
- $("pname").textContent=p.name+" | "+t(45)+": "+totalText(p);
+ $("pname").textContent=p.name+" | "+t(30)+": "+totalText(p);
  let bal=balances(p);
- $("entries").innerHTML=p.tx.map((x,i)=>"<tr><td><b>"+(i+1)+".</b></td><td>"+esc(x[0])+"</td><td>"+esc(x[1])+
- (showEdit?'<br><button class="small" onclick="editEntry('+i+')">'+t(47)+"</button>"+
- '<button class="small danger" onclick="delEntry('+i+')">'+t(48)+"</button>":"")+"</td><td>"+
+ $("entries").innerHTML=p.tx.map((x,i)=>"<tr><td><b>"+(i+1)+"</b></td><td>"+esc(x[0])+"</td><td>"+esc(x[1])+
+ (showEdit?'<br><button class="small" onclick="editEntry('+i+')">'+t(32)+"</button>"+
+ '<button class="small danger" onclick="delEntry('+i+')">'+t(33)+"</button>":"")+"</td><td>"+
  amtHtml(x[2],x[4])+"</td><td>"+esc(x[3])+"</td><td>"+amtHtml(bal[i],x[4])+"</td></tr>").reverse().join("");
-}
-function openPrintPreview(){
- let p=person(curId);if(!p)return;
- $("printBalance").textContent=p.name+" | "+t(45)+": "+totalText(p);
- let bal=balances(p);
- $("printEntries").innerHTML=p.tx.map((x,i)=>"<tr><td><b>"+(i+1)+".</b></td><td>"+esc(x[0])+"</td><td>"+esc(x[1])+"</td><td>"+
- amtHtml(x[2],x[4])+"</td><td>"+esc(x[3])+"</td><td>"+amtHtml(bal[i],x[4])+"</td></tr>").reverse().join("");
- openModal("mPrint");$("printBox").scrollTop=0;
-}
-function openShare(){
- let p=person(curId);if(!p)return;let n=p.tx.length;
- $("shareInfo").textContent=p.name+" : "+n+" "+t(46);
- $("shareFrom").value=Math.max(1,n-29);$("shareTo").value=n;
- $("shareFrom").max=n;$("shareTo").max=n;$("shareStatus").textContent="";openModal("mShare");
-}
-function fitText(ctx,text,maxW){text=String(text??"");while(ctx.measureText(text).width>maxW&&text.length>3)text=text.slice(0,-2);return text}
-async function shareRange(kind){
- let p=person(curId);if(!p)return;let n=p.tx.length;if(!n)return alert(t(63));
- let from,to;
- if(kind==="last30"){from=Math.max(1,n-29);to=n}
- else if(kind==="all"){from=1;to=n}
- else{from=parseInt($("shareFrom").value);to=parseInt($("shareTo").value)}
- if(!from||!to||from<1||to>n||from>to)return alert(t(21)+" / "+t(22)+" : 1 - "+n);
- let bal=balances(p),rows=[];
- for(let i=to-1;i>=from-1;i--)rows.push({x:p.tx[i],bal:bal[i],no:i+1});
- let W=1080,rowH=66,headH=300,H=headH+rows.length*rowH+70;
- let c=document.createElement("canvas");c.width=W;c.height=H;let x=c.getContext("2d");
- x.fillStyle="#ffffff";x.fillRect(0,0,W,H);x.fillStyle="#0a5c36";x.textAlign="center";
- x.font="bold 52px Arial";x.fillText("Digital LEDGER BOOK",W/2,70);
- x.font="30px Arial";x.fillText("Made By Hashmat Khan",W/2,115);
- x.strokeStyle="#0a5c36";x.lineWidth=4;x.strokeRect(30,140,W-60,86);
- x.font="bold 38px Arial";x.fillText(fitText(x,p.name+" | "+t(45)+": "+totalText(p),W-90),W/2,195);
- x.fillStyle="#333";x.font="30px Arial";x.fillText(t(46)+" "+from+" - "+to+" ("+n+")",W/2,262);
- let cols=[30,110,300,540,740,880,W-30],heads=["No.",t(12),t(13),t(14),t(15),t(16)];
- x.fillStyle="#0a5c36";x.fillRect(30,headH-46,W-60,56);x.fillStyle="#fff";x.font="bold 28px Arial";
- heads.forEach((h,i)=>x.fillText(fitText(x,h,cols[i+1]-cols[i]-10),(cols[i]+cols[i+1])/2,headH-8));
- rows.forEach((r,ri)=>{
-  let y=headH+ri*rowH;
-  if(ri%2){x.fillStyle="#eef7f1";x.fillRect(30,y+10,W-60,rowH)}
-  x.strokeStyle="#ddd";x.lineWidth=1;x.beginPath();x.moveTo(30,y+10+rowH);x.lineTo(W-30,y+10+rowH);x.stroke();
-  let vals=[r.no+".",r.x[0],r.x[1],fmt(r.x[2])+" "+r.x[4],r.x[3],fmt(r.bal)+" "+r.x[4]];
-  vals.forEach((v,i)=>{
-   x.font=(i===0||i>=3?"bold ":"")+"28px Arial";
-   x.fillStyle=i===3||i===5?(Number(i===3?r.x[2]:r.bal)<0?"#c00":"#087a45"):"#222";
-   x.fillText(fitText(x,v,cols[i+1]-cols[i]-14),(cols[i]+cols[i+1])/2,y+52);
-  });
- });
- let blob=await new Promise(res=>c.toBlob(res,"image/png"));
- let file=new File([blob],"ledger_"+p.name.replace(/\s+/g,"_")+".png",{type:"image/png"});
- if(navigator.canShare&&navigator.canShare({files:[file]})){
-  try{await navigator.share({files:[file],title:p.name});closeModal("mShare");return}catch(e){if(e.name==="AbortError")return}
- }
- let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=file.name;
- document.body.appendChild(a);a.click();a.remove();$("shareStatus").textContent=t(35)+" ✓";
 }
 function openEntry(){
- editIndex=-1;$("entryTitle").textContent=t(29);setSign(1);
+ editIndex=-1;$("entryTitle").textContent=t(20);setSign(1);
  let d=new Date();$("date").value=String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0")+"/"+d.getFullYear();
  $("details").value="";$("amount").value="";$("extra").value="";openModal("mEntry");
 }
 function editEntry(i){
- let x=person(curId).tx[i];editIndex=i;$("entryTitle").textContent=t(30);
+ let x=person(curId).tx[i];editIndex=i;$("entryTitle").textContent=t(21);
  $("date").value=x[0];$("details").value=x[1];$("amount").value=Math.abs(x[2]);
  setSign(Number(x[2])<0?-1:1);$("extra").value=x[3];$("currency").value=x[4];openModal("mEntry");
 }
 function saveEntry(){
- if(!$("details").value||$("amount").value==="")return alert(t(64));
+ if(!$("details").value||$("amount").value==="")return alert(t(48));
  let x=[$("date").value,$("details").value,sign*Math.abs(Number($("amount").value)),$("extra").value,$("currency").value];
  if(editIndex>=0)person(curId).tx[editIndex]=x;else person(curId).tx.push(x);
  editIndex=-1;save();closeModal("mEntry");renderDetail();renderList();window.scrollTo({top:0,behavior:"smooth"});
 }
-function delEntry(i){if(!confirm(t(62)))return;person(curId).tx.splice(i,1);save();renderDetail();renderList()}
+function delEntry(i){if(!confirm(t(46)))return;person(curId).tx.splice(i,1);save();renderDetail();renderList()}
 function doBackup(){
  $("backupText").value=JSON.stringify({app:"Digital LEDGER BOOK",backupDate:new Date().toISOString(),persons:data.persons},null,2);
  $("backupStatus").textContent="";openModal("mBackup");
@@ -402,37 +343,33 @@ function downloadBackup(){
  try{
   let blob=new Blob([$("backupText").value],{type:"application/json;charset=utf-8"});
   let a=document.createElement("a");
-  a.href=URL.createObjectURL(blob);
-  a.download="khata_backup.json";
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
+  a.href=URL.createObjectURL(blob);a.download="khata_backup.json";
+  document.body.appendChild(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-  $("backupStatus").textContent="Download request bhej di. Downloads check karein; agar file na mile to Copy Backup dabayein.";
- }catch(e){
-  $("backupStatus").textContent="Download fail hua. Copy Backup dabayein.";
- }
+  $("backupStatus").textContent=t(55);
+ }catch(e){$("backupStatus").textContent="Download failed."}
 }
 async function copyBackup(){
- let ta=$("backupText");
- ta.focus();ta.select();ta.setSelectionRange(0,ta.value.length);
- let ok=false;
- try{ok=document.execCommand("copy")}catch(e){}
+ let ta=$("backupText");ta.focus();ta.select();ta.setSelectionRange(0,ta.value.length);
+ let ok=false;try{ok=document.execCommand("copy")}catch(e){}
  if(!ok){try{await navigator.clipboard.writeText(ta.value);ok=true}catch(e){}}
- $("backupStatus").textContent=ok?t(36)+" ✓":t(36)+" : text select hai, long press karke Copy dabao";
+ $("backupStatus").textContent=ok?t(25)+" ✓":t(25);
 }
 function openRestore(){$("restoreFile").value="";$("restoreText").value="";openModal("mRestore")}
 function applyRestore(o){
- if(!o||!Array.isArray(o.persons))return alert(t(39)+" ✗");
+ if(!o||!Array.isArray(o.persons))return alert("Invalid backup ✗");
  if(!confirm(t(9)+"?"))return;
  data={persons:o.persons};save();closeModal("mRestore");goHome();alert(t(9)+" ✓");
 }
-function doRestore(){try{applyRestore(JSON.parse($("restoreText").value))}catch(e){alert(t(39)+" ✗")}}
+function doRestore(){try{applyRestore(JSON.parse($("restoreText").value))}catch(e){alert("Invalid backup ✗")}}
 function restoreFromFile(){
- let f=$("restoreFile").files[0];if(!f)return alert(t(37));
+ let f=$("restoreFile").files[0];if(!f)return alert(t(51));
  let r=new FileReader();
- r.onload=e=>{try{applyRestore(JSON.parse(e.target.result))}catch(err){alert(t(39)+" ✗")}};
+ r.onload=e=>{try{applyRestore(JSON.parse(e.target.result))}catch(err){alert("Invalid backup ✗")}};
  r.readAsText(f);
 }
+const CUR=`EUR • Euro|USD • US Dollar|GBP • British Pound|PKR • Pakistani Rupee|AFN • Afghan Afghani|INR • Indian Rupee|AED • UAE Dirham|SAR • Saudi Riyal|QAR • Qatar Riyal|KWD • Kuwait Dinar|OMR • Oman Rial|BHD • Bahrain Dinar|TRY • Turkish Lira|CNY • Chinese Yuan|JPY • Japanese Yen|CAD • Canadian Dollar|AUD • Australian Dollar|CHF • Swiss Franc|SEK • Swedish Krona|NOK • Norwegian Krone|DKK • Danish Krone|PLN • Polish Zloty|CZK • Czech Koruna|HUF • Hungarian Forint|RON • Romanian Leu|BGN • Bulgarian Lev|RUB • Russian Ruble|UAH • Ukrainian Hryvnia|BYN • Belarus Ruble|MDL • Moldovan Leu|RSD • Serbian Dinar|BAM • Bosnia Mark|MKD • Macedonian Denar|ALL • Albanian Lek|ISK • Iceland Krona|GEL • Georgian Lari|AMD • Armenian Dram|AZN • Azerbaijan Manat|KZT • Kazakh Tenge|UZS • Uzbek Som|TJS • Tajik Somoni|TMT • Turkmen Manat|KGS • Kyrgyz Som|IRR • Iranian Rial|IQD • Iraqi Dinar|SYP • Syrian Pound|LBP • Lebanese Pound|JOD • Jordan Dinar|ILS • Israeli Shekel|EGP • Egyptian Pound|LYD • Libyan Dinar|TND • Tunisian Dinar|DZD • Algerian Dinar|MAD • Moroccan Dirham|SDG • Sudanese Pound|ETB • Ethiopian Birr|KES • Kenyan Shilling|UGX • Ugandan Shilling|TZS • Tanzanian Shilling|NGN • Nigerian Naira|GHS • Ghana Cedi|ZAR • South African Rand|AOA • Angolan Kwanza|ZMW • Zambian Kwacha|MZN • Mozambique Metical|BWP • Botswana Pula|NAD • Namibian Dollar|MUR • Mauritius Rupee|SCR • Seychelles Rupee|RWF • Rwandan Franc|SOS • Somali Shilling|BDT • Bangladeshi Taka|LKR • Sri Lanka Rupee|NPR • Nepal Rupee|BTN • Bhutan Ngultrum|MVR • Maldives Rufiyaa|MMK • Myanmar Kyat|THB • Thai Baht|VND • Vietnam Dong|IDR • Indonesian Rupiah|MYR • Malaysian Ringgit|SGD • Singapore Dollar|PHP • Philippine Peso|KRW • South Korean Won|TWD • Taiwan Dollar|HKD • Hong Kong Dollar|KHR • Cambodia Riel|LAK • Laos Kip|BND • Brunei Dollar|MNT • Mongolian Tugrik|FJD • Fiji Dollar|NZD • New Zealand Dollar|MXN • Mexican Peso|BRL • Brazilian Real|ARS • Argentine Peso|CLP • Chilean Peso|COP • Colombian Peso|PEN • Peruvian Sol|UYU • Uruguay Peso|PYG • Paraguay Guarani|BOB • Boliviano|VES • Venezuela Bolivar|TTD • Trinidad Dollar|JMD • Jamaican Dollar|GTQ • Guatemala Quetzal|CRC • Costa Rica Colon|PAB • Panama Balboa|DOP • Dominican Peso|CUP • Cuban Peso|XCD • East Caribbean Dollar|KYD • Cayman Dollar|GIP • Gibraltar Pound`;
+$("currency").innerHTML=CUR.split("|").map(s=>{let i=s.indexOf(" ");return '<option value="'+s.slice(0,i)+'">'+s+'</option>'}).join("");
+$("currency").value="PKR";
 buildLang();setSign(1);applyLang();initPin();
 </script></body></html>
